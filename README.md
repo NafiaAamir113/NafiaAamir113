@@ -24,7 +24,7 @@
       <p style="margin: 6px 0;">
         My work focuses on developing reliable and data-driven AI systems that improve 
         the factuality, robustness, and trustworthiness of modern machine learning models 
-        in real-world settings. I aim to pursue <b>fully funded graduate studies</b>.</p>
+        in real-world settings.</p>
     </td>
     <td width="35%" align="right" style="vertical-align: middle; border: none;">
       <img src ="https://camo.githubusercontent.com/14488cdf28d5ced72f07888590f05883c8b4ff15288896a06d5803bf91dc2607/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f4c3152317476493973766b495777705659722f67697068792e676966"
