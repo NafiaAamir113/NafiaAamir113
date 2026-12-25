@@ -16,15 +16,20 @@
         I’m Nafia — a recent Information Technology graduate who consistently 
         <b>ranked among the top 3 students in my batch, graduating 2nd with a CGPA of 3.75/4.00</b>.
       </p>
-      <p style="margin: 6px 0;">
-        Currently, I serve as a <b>Section Leader at Stanford Code in Place (2025–Present)</b>, 
-        where I teach Python to a global cohort of students and mentor them in structured 
-        problem-solving and computational thinking.
-      </p>
-      <p style="margin: 6px 0;">
-        My work focuses on developing reliable and data-driven AI systems that improve 
-        the factuality, robustness, and trustworthiness of modern machine learning models 
-        in real-world settings.</p>
+    <p style="margin: 6px 0;">
+    Currently, I work as a <b>Backend AI Engineer</b>, developing LLM-powered
+    applications and Retrieval-Augmented Generation (RAG) systems. My experience
+    also includes serving as a <b>Stanford Section Leader across four cohorts
+    (2025–2026)</b>, teaching Python and Probability for AI through Stanford's
+    Code in Place, Code in Place X, and Probability for AI programs.
+  </p>
+  <p style="margin: 6px 0;">
+    My interests lie in <b>Applied Machine Learning, Large Language Models,
+    Retrieval-Augmented Generation, and Data-Centric AI</b>. I am particularly
+    interested in building reliable, evidence-grounded AI systems and exploring
+    ways to improve the factuality, robustness, and trustworthiness of machine
+    learning models.
+  </p>
     </td>
     <td width="35%" align="right" style="vertical-align: middle; border: none;">
       <img src ="https://camo.githubusercontent.com/14488cdf28d5ced72f07888590f05883c8b4ff15288896a06d5803bf91dc2607/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f4c3152317476493973766b495777705659722f67697068792e676966"
