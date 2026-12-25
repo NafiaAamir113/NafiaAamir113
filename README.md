@@ -13,7 +13,7 @@
   <tr>
     <td width="65%" style="vertical-align: middle; border: none; padding-right: 20px;">
       <p style="margin: 6px 0;">
-        I’m Nafia — a recent Information Technology graduate who consistently 
+        I’m Nafia — an Information Technology graduate who consistently 
         <b>ranked among the top 3 students in my batch, graduating 2nd with a CGPA of 3.75/4.00</b>.
       </p>
     <p style="margin: 6px 0;">
