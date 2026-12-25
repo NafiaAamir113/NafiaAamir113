@@ -199,7 +199,7 @@ A retrieval-augmented AI system designed for structured legal document generatio
 ## 🎓 Teaching & Mentorship
 
 - 👩‍🏫 Section Leader — Stanford Code in Place  
-- 🌍 Taught students from 10+ countries  
+- 🌍 Taught students from 22 countries  
 - 🎤 Python Mentor — University Tech Community  
 - 🧑‍🏫 Conducted structured programming workshops
 
